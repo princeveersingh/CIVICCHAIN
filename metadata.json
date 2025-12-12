@@ -1,0 +1,9 @@
+{
+  "name": "CivicChain",
+  "description": "A global civic-tech platform empowering citizens to report infrastructure issues, powered by Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
